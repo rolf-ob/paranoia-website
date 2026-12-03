@@ -10,5 +10,9 @@
 	<h1>Paranoia Official Website</h1>
 	<h2>Site visits: {{ visits }}</h2>
 	<a href="https://github.com/rolf-ob/paranoia">GitHub</a>
+	<br>
+	<a href="{{ url_for("static", filename="file.txt") }}" download="paranoia">Latest Release</a>
+	<br>
+	<p>Older Releases:</p>
 </body>
 </html>
