@@ -9,10 +9,11 @@
 <body>
 	<h1>Paranoia Official Website</h1>
 	<h2>Site visits: {{ visits }}</h2>
+	<h3>GitHub source code repository</h3>
 	<a href="https://github.com/rolf-ob/paranoia">GitHub</a>
-	<br>
-	<a href="{{ url_for("static", filename="file.txt") }}" download="paranoia">Latest Release</a>
-	<br>
-	<p>Older Releases:</p>
+	<h3>Latest Release</h3>
+	<a href="{{ url_for("static", filename="Paranoia-0.1.0-win64.exe") }}" download="paranoia">Latest Release</a>
+	<h3>Older Releases:</h3>
+	<a href="{{ url_for("static", filename="Paranoia-0.1.0-win64.exe") }}" download="paranoia">0.1.0</a>
 </body>
 </html>
