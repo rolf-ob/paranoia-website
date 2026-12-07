@@ -7,13 +7,24 @@
 </head>
 
 <body>
-	<h1>Paranoia Official Website</h1>
-	<h2>Site visits: {{ visits }}</h2>
-	<h3>GitHub source code repository</h3>
-	<a href="https://github.com/rolf-ob/paranoia">GitHub</a>
-	<h3>Latest Release</h3>
-	<a href="{{ url_for("static", filename="Paranoia-0.1.0-win64.exe") }}" download="paranoia">Latest Release</a>
-	<h3>Older Releases:</h3>
-	<a href="{{ url_for("static", filename="Paranoia-0.1.0-win64.exe") }}" download="paranoia">0.1.0</a>
+	<h1 style="font-family:verdana">Paranoia Official Website</h1>
+	<h2 style="font-family:verdana">Site visits: {{ visits }}</h2>
+
+	<h3 style="font-family:verdana">GitHub source code repository</h3>
+	<a style="font-family:verdana" href="https://github.com/rolf-ob/paranoia">GitHub</a>
+
+	<h3 style="font-family:verdana">How to run the game:<h3>
+	<p style="font-family:verdana">
+		Download the latest release or a preffered older release. <br>
+		Run the installer and take note of the path it's being installed to. <br>
+		Go to that path and into "Paranoia X.X.X/bin" and run the Paranoia.exe file. <br>
+		Note that moving Paranoia.exe out of the folder will break it, as it needs the res, include etc folders to work. <br>
+	</p>
+	
+	<h3 style="font-family:verdana">Latest Release</h3>
+	<a style="font-family:verdana" href="{{ url_for("static", filename="Paranoia-0.1.0-win64.exe") }}" download="paranoia">Latest Release</a>
+	
+	<h3 style="font-family:verdana">Older Releases:</h3>
+	<a style="font-family:verdana" href="{{ url_for("static", filename="Paranoia-0.1.0-win64.exe") }}" download="paranoia">0.1.0</a>
 </body>
 </html>
